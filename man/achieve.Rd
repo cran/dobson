@@ -1,11 +1,11 @@
-\name{achievement}
-\alias{achievement}
+\name{achieve}
+\alias{achieve}
 \docType{data}
-\title{Achievement data from table 6.15}
+\title{Achievement data from table 6.13}
 \description{
 Achievement scores after three training methods
 }
-\usage{data(achievement)}
+\usage{data(achieve)}
 
 \format{
   A \code{tibble} with 21 observations and the following 3 variables.
@@ -16,10 +16,10 @@ Achievement scores after three training methods
   }
 }
 
-\references{Winer, B. J. (1971). \emph{Statistical Principles in Experimental Design} (2nd ed.).}
+\references{Winer, B. J. (1971). \emph{Statistical Principles in Experimental Design} (2nd edition).}
 \examples{
-data(achievement)
-summary(achievement)
+data(achieve)
+summary(achieve)
 }
 \keyword{datasets}
 

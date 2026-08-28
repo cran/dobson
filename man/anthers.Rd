@@ -1,7 +1,7 @@
 \name{anthers}
 \alias{anthers}
 \docType{data}
-\title{Embryogenic anthers data from table 7.2}
+\title{Embryogenic anthers data from table 7.5}
 \description{Numbers of embryogenic anthers of the plant species Datura
 innoxia Mill obtained when anthers were prepared under
 several different conditions
@@ -13,8 +13,8 @@ several different conditions
   \describe{
     \item{\code{y}}{numbers of embryogenic anthers}
     \item{\code{n}}{number of anthers}
-    \item{\code{storage}}{storage condition, control or treatment}
-    \item{\code{centrifuge}}{centrifuging force (g)}
+    \item{\code{newstor}}{storage condition, 0 = control or 1 = treatment}
+    \item{\code{x}}{log (base e) of centrifuging force (g)}
   }
 }
 
